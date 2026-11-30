@@ -1,0 +1,35 @@
+{
+  "name": "gestao-indicadores-backend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "API do projeto Gestão e Indicadores (UniFAP - PI)",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "build:front": "npm --prefix ../frontend install && npm --prefix ../frontend run build",
+    "dev:front": "npm --prefix ../frontend run dev",
+    "test": "jest --runInBand --passWithNoTests",
+    "test:coverage": "jest --runInBand --passWithNoTests --coverage",
+    "criar-admin": "node scripts/criar-admin.js",
+    "popular": "node scripts/popular.js",
+    "dados-exemplo": "node scripts/dados-exemplo.js"
+  },
+  "dependencies": {
+    "connect-pg-simple": "^10.0.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-session": "^1.19.0",
+    "multer": "^2.5.0",
+    "pg": "^8.13.1",
+    "swagger-ui-express": "^5.0.1",
+    "yaml": "^2.9.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  }
+}
